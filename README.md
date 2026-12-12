@@ -90,7 +90,10 @@ node scripts/run-pipeline.mjs
 | 人手で research カタログへ取り込む | 本番・`*.pages.dev` への負荷試験・全ページ煙テスト |
 | 検索語の追加 | Kitsune 本番 Worker への機能混入 |
 
-取り込みが必要になったら、`candidates/` を見て Kitsune 側の `research/ow-youtube-coaching-catalog.md` へ **ユーザー依頼時だけ** 反映してください。
+取り込みが必要になったら、次のどちらか（**ユーザー依頼時だけ**）:
+
+1. Kitsune 側の `research/ow-youtube-coaching-catalog.md` へ人手で追記する
+2. 管理画面 **https://owkitsune.com/admin/coaching** に `candidates/*.md` を貼って取り込む（状態・Gemini採点用。公開特集には自動では出ない）
 
 ## 主なファイル
 

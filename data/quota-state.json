@@ -1,8 +1,8 @@
 {
   "date_pt": "2026-12-11",
-  "search_calls_used": 0,
-  "other_units_used": 0,
+  "search_calls_used": 10,
+  "other_units_used": 13,
   "last_stop_reason": null,
-  "last_run_at": "2026-12-12T01:44:35.728Z",
-  "last_run_summary": "DRY_RUN planned 10 searches; cursor -> 10"
+  "last_run_at": "2026-12-12T01:45:18.173Z",
+  "last_run_summary": "candidates=66, excluded=3, dupes=11, search_used=10/90, other_units=13, ok"
 }

@@ -1,8 +1,8 @@
 {
-  "date_pt": null,
+  "date_pt": "2026-12-11",
   "search_calls_used": 0,
   "other_units_used": 0,
   "last_stop_reason": null,
-  "last_run_at": null,
-  "last_run_summary": null
+  "last_run_at": "2026-12-12T01:44:35.728Z",
+  "last_run_summary": "DRY_RUN planned 10 searches; cursor -> 10"
 }

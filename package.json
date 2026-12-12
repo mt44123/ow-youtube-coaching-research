@@ -7,7 +7,7 @@
   "scripts": {
     "seed": "node scripts/seed-from-catalog.mjs",
     "discover": "node scripts/run-pipeline.mjs",
-    "discover:dry": "DRY_RUN=1 node scripts/run-pipeline.mjs"
+    "discover:dry": "node -e \"process.env.DRY_RUN='1'; import('./scripts/run-pipeline.mjs')\""
   },
   "engines": {
     "node": ">=20"

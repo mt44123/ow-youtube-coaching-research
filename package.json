@@ -1,0 +1,15 @@
+{
+  "name": "ow-youtube-coaching-research",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free-tier scheduled discovery for OW2 coaching/learning YouTube candidates (separate from KITSUNEGUIDE).",
+  "scripts": {
+    "seed": "node scripts/seed-from-catalog.mjs",
+    "discover": "node scripts/run-pipeline.mjs",
+    "discover:dry": "DRY_RUN=1 node scripts/run-pipeline.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "cursor": 0,
+  "searches_per_run": 10,
+  "terms": [
+    {
+      "q": "オーバーウォッチ2 コーチング",
+      "language": "ja",
+      "intent": "coaching"
+    },
+    {
+      "q": "オーバーウォッチ2 講座",
+      "language": "ja",
+      "intent": "guide"
+    },
+    {
+      "q": "オーバーウォッチ2 解説 立ち回り",
+      "language": "ja",
+      "intent": "fundamentals"
+    },
+    {
+      "q": "オーバーウォッチ2 VOD レビュー",
+      "language": "ja",
+      "intent": "vod_review"
+    },
+    {
+      "q": "OW2 初心者 ガイド プレイリスト",
+      "language": "ja",
+      "intent": "playlist"
+    },
+    {
+      "q": "Overwatch 2 coaching",
+      "language": "en",
+      "intent": "coaching"
+    },
+    {
+      "q": "Overwatch 2 VOD review",
+      "language": "en",
+      "intent": "vod_review"
+    },
+    {
+      "q": "Overwatch 2 fundamentals guide",
+      "language": "en",
+      "intent": "fundamentals"
+    },
+    {
+      "q": "Overwatch 2 educational playlist",
+      "language": "en",
+      "intent": "playlist"
+    },
+    {
+      "q": "Overwatch 2 tank guide",
+      "language": "en",
+      "intent": "role_guide"
+    },
+    {
+      "q": "Overwatch 2 support guide",
+      "language": "en",
+      "intent": "role_guide"
+    },
+    {
+      "q": "Overwatch 2 DPS guide",
+      "language": "en",
+      "intent": "role_guide"
+    },
+    {
+      "q": "오버워치2 코칭",
+      "language": "ko",
+      "intent": "coaching"
+    },
+    {
+      "q": "오버워치2 강의",
+      "language": "ko",
+      "intent": "guide"
+    },
+    {
+      "q": "오버워치2 기본개념",
+      "language": "ko",
+      "intent": "fundamentals"
+    },
+    {
+      "q": "오버워치2 VOD 리뷰",
+      "language": "ko",
+      "intent": "vod_review"
+    },
+    {
+      "q": "守望先锋2 教学",
+      "language": "zh-Hans",
+      "intent": "guide"
+    },
+    {
+      "q": "守望先锋2 复盘",
+      "language": "zh-Hans",
+      "intent": "vod_review"
+    },
+    {
+      "q": "守望先锋2 教练",
+      "language": "zh-Hans",
+      "intent": "coaching"
+    },
+    {
+      "q": "Overwatch 2 教學",
+      "language": "zh-Hant",
+      "intent": "guide"
+    },
+    {
+      "q": "Overwatch 2 攻略 教學",
+      "language": "zh-Hant",
+      "intent": "guide"
+    },
+    {
+      "q": "Overwatch 2 guía coaching",
+      "language": "es",
+      "intent": "coaching"
+    },
+    {
+      "q": "Overwatch 2 guía principiantes",
+      "language": "es",
+      "intent": "fundamentals"
+    },
+    {
+      "q": "Overwatch 2 review VOD español",
+      "language": "es",
+      "intent": "vod_review"
+    },
+    {
+      "q": "Overwatch 2 coaching português",
+      "language": "pt",
+      "intent": "coaching"
+    },
+    {
+      "q": "Overwatch 2 guia iniciante",
+      "language": "pt",
+      "intent": "fundamentals"
+    },
+    {
+      "q": "Overwatch 2 análise VOD",
+      "language": "pt",
+      "intent": "vod_review"
+    },
+    {
+      "q": "Overwatch 2 коучинг",
+      "language": "ru",
+      "intent": "coaching"
+    },
+    {
+      "q": "Overwatch 2 гайд обучение",
+      "language": "ru",
+      "intent": "guide"
+    },
+    {
+      "q": "Overwatch 2 разбор VOD",
+      "language": "ru",
+      "intent": "vod_review"
+    },
+    {
+      "q": "Overwatch 2 coaching français",
+      "language": "fr",
+      "intent": "coaching"
+    },
+    {
+      "q": "Overwatch 2 guide débutant",
+      "language": "fr",
+      "intent": "fundamentals"
+    },
+    {
+      "q": "Overwatch 2 analyse VOD",
+      "language": "fr",
+      "intent": "vod_review"
+    },
+    {
+      "q": "Overwatch 2 Coaching deutsch",
+      "language": "de",
+      "intent": "coaching"
+    },
+    {
+      "q": "Overwatch 2 Guide Anfänger",
+      "language": "de",
+      "intent": "fundamentals"
+    },
+    {
+      "q": "Overwatch 2 map guide educational",
+      "language": "en",
+      "intent": "map_guide"
+    },
+    {
+      "q": "Overwatch 2 hero guide ranked",
+      "language": "en",
+      "intent": "hero_guide"
+    },
+    {
+      "q": "OW2 マップガイド 解説",
+      "language": "ja",
+      "intent": "map_guide"
+    },
+    {
+      "q": "OW2 ロール解説 タンク",
+      "language": "ja",
+      "intent": "role_guide"
+    },
+    {
+      "q": "오버워치2 히어로 가이드",
+      "language": "ko",
+      "intent": "hero_guide"
+    }
+  ]
+}

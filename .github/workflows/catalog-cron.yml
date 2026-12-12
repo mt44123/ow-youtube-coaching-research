@@ -1,0 +1,68 @@
+name: Catalog discovery cron
+
+on:
+  schedule:
+    # Daily 12:00 UTC (~21:00 JST)
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Skip YouTube API (cursor smoke only)"
+        type: boolean
+        default: false
+      searches_per_run:
+        description: "Override searches this run (blank = file default)"
+        required: false
+        type: string
+
+concurrency:
+  group: catalog-discovery
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run pipeline
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DRY_RUN: ${{ inputs.dry_run == true && '1' || '' }}
+          SEARCHES_PER_RUN: ${{ inputs.searches_per_run }}
+        run: node scripts/run-pipeline.mjs
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add candidates data queries
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: catalog discovery $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Notify failure
+        if: failure()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          if [ -z "$DISCORD_WEBHOOK_URL" ]; then
+            echo "No webhook configured"
+            exit 0
+          fi
+          curl -sS -H 'Content-Type: application/json' \
+            -d "{\"content\":\"❌ catalog-cron failed: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}" \
+            "$DISCORD_WEBHOOK_URL" || true

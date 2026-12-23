@@ -1,8 +1,8 @@
 {
-  "date_pt": "2026-12-22",
+  "date_pt": "2026-12-23",
   "search_calls_used": 10,
-  "other_units_used": 13,
+  "other_units_used": 14,
   "last_stop_reason": null,
-  "last_run_at": "2026-12-22T18:59:24.023Z",
-  "last_run_summary": "candidates=5, excluded=8, dupes=67, search_used=10/90, other_units=13, ok"
+  "last_run_at": "2026-12-23T18:51:54.776Z",
+  "last_run_summary": "candidates=7, excluded=3, dupes=70, search_used=10/90, other_units=14, ok"
 }
